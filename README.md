@@ -1,14 +1,11 @@
 # Santiago Pérez Guerrero
 
-Data Engineer · Developer · Murcia, ESP  
-DAM → ADE · Building at the intersection of data and corporate finance.
-
 ---
 
 ## now
 
 → Finished DAM @ IES Infanta Elena  
-→ Starting ADE @ Universidad de Murcia — Sept 2026  
+→ Starting BBA @ Universidad de Murcia 
 → Data & Process Analyst @ Ayuntamiento de Abanilla  
 
 ---
@@ -40,8 +37,6 @@ DAM → ADE · Building at the intersection of data and corporate finance.
 
 ## reach
 
-[santiperez.vercel.app](https://santiperez.vercel.app) · [linkedin](https://linkedin.com/in/santiago-perez-guerrero)
+[linkedin](https://linkedin.com/in/santiago-perez-guerrero)
 
----
 
-*No shortcuts. No templates. Just code, docs and coffee.*
