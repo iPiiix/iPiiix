@@ -8,7 +8,7 @@
 
 ## now
 
-* **Founder** @ [**Numic**](https://github.com/iPiiix) — B2B SaaS business management & Veri*Factu invoicing platform (product engineering, commercial strategy & operations)
+* **Founder** @ [**Numic**](https://numic.es) — B2B SaaS business management & Veri*Factu invoicing platform (product engineering, commercial strategy & operations)
 * **Analyst** @ **Business & Finance Club Murcia** — company analysis, valuation & corporate finance
 * **BBA Student (ADE)** @ **Universidad de Murcia** *(2026 – Present)*
 * **Higher Technician in Multiplatform Application Development (DAM)** @ **IES Infanta Elena** *(Completed · 2024 – 2026)*
