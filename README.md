@@ -1,11 +1,12 @@
 # Santiago Pérez Guerrero
 
----
 
 ## now
 
 → Finished DAM @ IES Infanta Elena  
+
 → Starting BBA @ Universidad de Murcia 
+
 → Data & Process Analyst @ Ayuntamiento de Abanilla  
 
 ---
